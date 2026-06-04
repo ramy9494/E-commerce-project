@@ -1,0 +1,34 @@
+1.the app needs a table view with all products showing the product img, name, price, current discount and add to cart btn.
+2.admins should be able to update, delete, create a product (including updating a photo)
+3.customers should be able to make an order
+4.app needs a table view for all orders showing delivery date, order status, paid amount as well as product & customer data
+5.the order status can be unconfirmed, delivered and cancelled. the table should be filterable by this status
+6.customers should be able to create, edit and delete an order
+7.orders may be paid on delivery ==> unconfirmed status
+8.on making order the price of delivery should be added to net price
+9.customer data should contain fullName, national ID, email 
+10.the home page should be a dashboard to display important inf. for the last 7,30,90 days:
+	-orders made on the current day
+	-statistics on recent orders
+	-statistics on most bought products and least bought
+11.admins should define some settings like: delivery price, 
+12.Dark mode
+
+Features:
+
+products
+orders
+customers
+cart
+settings
+Dashboard
+
+Pages:
+Dashboard
+Products
+order
+cart
+user signup
+Login
+Account settings
+
